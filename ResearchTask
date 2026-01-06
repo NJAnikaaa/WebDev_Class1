@@ -1,0 +1,21 @@
+1. What is semantic HTML?
+Ans: Semantic HTML refers to HTML tags that clearly describe their purpose and the type of content they contain.
+It improves accessibility,SEO,and code readability. 
+examples: header,nav,section,small,article,footer,aside etc.
+
+2.Why use <header> instead of <div class="header">?
+Ans: Use header because it's semantic- browsers,seach engines,& screen readers know it's <header>.
+<div class="header"> is just a generic box with no meaning.
+
+3.How does semantic HTML help with: 
+SEO (Search Engine Optimization)? 
+Accessibility? 
+Code Maintenance?
+Ans:
+SEO- Semantic tags tell search engines what each part of the page means.
+     This helps Google understand our content structure->better ranking and visibility.
+Accesibility- Screen readers can announce region like header,navigation or footer automatically.
+     User with disabilities can navigate pages more easily without extra coding.
+Code Maintenance- Semantic tags make code self-explanatory.
+        Developers instantly know the role of <header> vs a random <div>.
+        Easier teamworks and long term update.
